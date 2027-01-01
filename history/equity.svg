@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1000" width="1120" height="1000" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">含费模拟账户净值曲线 · 2026 年 12 月 31 日</title>
+<desc id="desc">上图显示两版各自起点以来的累计收益，下图统一从十月八日收盘起算。共同区间内两版收益分别为 15.27% 和 38.82%，最大回撤分别为 48.11% 和 18.17%。历史研究包含回放，不代表实盘。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;font-size:18px;fill:#475f73}
+.h{font-size:24px;font-weight:700;fill:#142d40}
+.v{font-family:"DejaVu Sans",sans-serif;font-weight:700}
+.line{stroke-width:3.4;fill:none;stroke-linejoin:round;stroke-linecap:round}
+</style>
+<rect x="1" y="1" width="1118" height="998" rx="20" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<path d="M1 21Q1 1 21 1H1099Q1119 1 1119 21V89H1Z" fill="#142d40"/>
+<text x="35" y="57" style="fill:white;font-size:30px;font-weight:700">含费模拟账户净值曲线</text>
+<text x="1083" y="55" text-anchor="end" style="fill:#d9e7f3;font-size:20px">历史研究 · 截至 2026-12-31 · 非实盘</text>
+<text x="36.00" y="136.00" text-anchor="start" class="h" style="">各自账户起点</text>
+<text x="36.00" y="169.00" text-anchor="start" class="" style="">v1.1.0 从 07-09 开始，v5.2.0 从 10-08 开始。起点以前留空。</text>
+<path d="M769.00 129.00L804.00 129.00" stroke="#3356b1" stroke-width="3.6" stroke-dasharray="none"/>
+<circle cx="786.00" cy="129.00" r="6" fill="#3356b1" stroke="#fff" stroke-width="2"/>
+<text x="816.00" y="136.00" text-anchor="start" class="v" style="fill:#3356b1">v1.1.0</text>
+<path d="M937.00 129.00L972.00 129.00" stroke="#b5491c" stroke-width="3.6" stroke-dasharray="none"/>
+<rect x="948.50" y="123.50" width="11" height="11" fill="#b5491c" stroke="#fff" stroke-width="2"/>
+<text x="984.00" y="136.00" text-anchor="start" class="v" style="fill:#b5491c">v5.2.0</text>
+<path d="M107.00 202.00L107.00 464.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="107.00" y="496.00" text-anchor="middle" class="" style="">07-09</text>
+<path d="M221.82 202.00L221.82 464.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="221.82" y="496.00" text-anchor="middle" class="" style="">07-31</text>
+<path d="M372.53 202.00L372.53 464.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="372.53" y="496.00" text-anchor="middle" class="" style="">08-31</text>
+<path d="M523.24 202.00L523.24 464.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="523.24" y="496.00" text-anchor="middle" class="" style="">09-30</text>
+<path d="M645.24 202.00L645.24 464.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="645.24" y="496.00" text-anchor="middle" class="" style="">10-30</text>
+<path d="M795.94 202.00L795.94 464.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="795.94" y="496.00" text-anchor="middle" class="" style="">11-30</text>
+<path d="M961.00 202.00L961.00 464.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="961.00" y="496.00" text-anchor="middle" class="" style="">12-31</text>
+<path d="M107.00 464.00L961.00 464.00" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="470.00" text-anchor="end" class="" style="">-40%</text>
+<path d="M107.00 411.60L961.00 411.60" stroke="#91a6b6" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="91.00" y="417.60" text-anchor="end" class="" style="">0%</text>
+<path d="M107.00 359.20L961.00 359.20" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="365.20" text-anchor="end" class="" style="">40%</text>
+<path d="M107.00 306.80L961.00 306.80" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="312.80" text-anchor="end" class="" style="">80%</text>
+<path d="M107.00 254.40L961.00 254.40" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="260.40" text-anchor="end" class="" style="">120%</text>
+<path d="M107.00 202.00L961.00 202.00" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="208.00" text-anchor="end" class="" style="">160%</text>
+<polyline class="line" stroke="#3356b1" points="107.00,411.60 114.18,415.96 121.35,425.58 128.53,419.47 135.71,413.03 142.88,416.70 150.06,423.17 157.24,429.42 164.41,423.81 171.59,417.08 178.76,416.48 185.94,410.64 193.12,400.91 200.29,398.47 207.47,387.64 214.65,388.60 221.82,400.11 229.00,402.00 236.18,394.97 243.35,384.75 250.53,392.00 257.71,384.34 264.88,376.50 272.06,368.66 279.24,360.59 286.41,358.69 293.59,357.38 300.76,351.63 307.94,349.50 315.12,343.27 322.29,342.24 329.47,322.60 336.65,303.04 343.82,323.30 351.00,313.80 358.18,295.14 365.35,296.03 372.53,295.35 379.71,286.47 386.88,267.34 394.06,288.83 401.24,283.97 408.41,255.13 415.59,254.45 422.76,259.23 429.94,258.24 437.12,245.55 444.29,251.49 451.47,258.66 458.65,254.04 465.82,258.49 473.00,247.72 480.18,233.53 487.35,232.57 494.53,229.02 501.71,206.84 508.88,248.53 516.06,254.55 523.24,275.60 530.41,298.98 537.59,295.42 544.76,295.42 551.94,295.42 559.12,292.56 566.29,282.98 573.47,287.69 580.65,270.36 587.82,272.22 595.00,289.61 602.18,296.56 609.35,326.56 616.53,350.55 623.71,369.61 630.88,372.02 638.06,373.76 645.24,374.54 652.41,377.10 659.59,381.30 666.76,384.48 673.94,371.68 681.12,370.23 688.29,361.59 695.47,348.60 702.65,349.60 709.82,347.60 717.00,337.92 724.18,345.21 731.35,364.38 738.53,383.42 745.71,387.20 752.88,401.35 760.06,396.12 767.24,389.22 774.41,380.29 781.59,365.46 788.76,357.59 795.94,355.55 803.12,358.06 810.29,350.57 817.47,339.94 824.65,333.58 831.82,328.44 839.00,306.27 846.18,291.11 853.35,302.08 860.53,305.20 867.71,290.75 874.88,287.78 882.06,308.25 889.24,310.64 896.41,308.37 903.59,306.40 910.76,329.09 917.94,333.25 925.12,322.36 932.29,321.61 939.47,312.98 946.65,289.08 953.82,284.37 961.00,261.78"/>
+<circle cx="107.00" cy="411.60" r="6" fill="#3356b1" stroke="#fff" stroke-width="2"/>
+<circle cx="961.00" cy="261.78" r="6" fill="#3356b1" stroke="#fff" stroke-width="2"/>
+<text x="976.00" y="268.78" text-anchor="start" class="v" style="fill:#3356b1;font-size:20px">+114.37%</text>
+<polyline class="line" stroke="#b5491c" points="530.41,411.60 537.59,408.95 544.76,414.79 551.94,413.47 559.12,417.28 566.29,410.93 573.47,417.33 580.65,417.75 587.82,412.45 595.00,409.02 602.18,403.65 609.35,392.85 616.53,385.22 623.71,397.24 630.88,390.63 638.06,386.40 645.24,390.01 652.41,385.19 659.59,379.12 666.76,383.37 673.94,378.42 681.12,378.51 688.29,373.91 695.47,357.33 702.65,347.29 709.82,356.91 717.00,356.95 724.18,356.17 731.35,356.17 738.53,356.17 745.71,356.17 752.88,356.17 760.06,356.17 767.24,346.75 774.41,348.39 781.59,339.33 788.76,344.93 795.94,331.16 803.12,337.63 810.29,324.87 817.47,320.94 824.65,327.96 831.82,333.31 839.00,333.31 846.18,325.29 853.35,336.55 860.53,344.89 867.71,357.08 874.88,357.08 882.06,357.08 889.24,357.08 896.41,348.86 903.59,334.23 910.76,353.00 917.94,361.09 925.12,361.09 932.29,361.09 939.47,360.71 946.65,355.63 953.82,361.21 961.00,360.75"/>
+<rect x="524.91" y="406.10" width="11" height="11" fill="#b5491c" stroke="#fff" stroke-width="2"/>
+<rect x="955.50" y="355.25" width="11" height="11" fill="#b5491c" stroke="#fff" stroke-width="2"/>
+<text x="976.00" y="367.75" text-anchor="start" class="v" style="fill:#b5491c;font-size:20px">+38.82%</text>
+<text x="522.41" y="397.60" text-anchor="end" class="" style="fill:#954017;font-size:16px">10-08 起</text>
+<path d="M35.00 519.00L1085.00 519.00" stroke="#c7d5dd" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="36.00" y="564.00" text-anchor="start" class="h" style="">相同日期区间</text>
+<text x="36.00" y="597.00" text-anchor="start" class="" style="">两条曲线以 10-08 收盘净值为基准，保留原有持仓与费用。</text>
+<path d="M769.00 557.00L804.00 557.00" stroke="#3356b1" stroke-width="3.6" stroke-dasharray="none"/>
+<circle cx="786.00" cy="557.00" r="6" fill="#3356b1" stroke="#fff" stroke-width="2"/>
+<text x="816.00" y="564.00" text-anchor="start" class="v" style="fill:#3356b1">v1.1.0</text>
+<path d="M937.00 557.00L972.00 557.00" stroke="#b5491c" stroke-width="3.6" stroke-dasharray="none"/>
+<rect x="948.50" y="551.50" width="11" height="11" fill="#b5491c" stroke="#fff" stroke-width="2"/>
+<text x="984.00" y="564.00" text-anchor="start" class="v" style="fill:#b5491c">v5.2.0</text>
+<path d="M107.00 630.00L107.00 892.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="107.00" y="924.00" text-anchor="middle" class="" style="">10-08</text>
+<path d="M235.10 630.00L235.10 892.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="235.10" y="924.00" text-anchor="middle" class="" style="">10-21</text>
+<path d="M377.43 630.00L377.43 892.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="377.43" y="924.00" text-anchor="middle" class="" style="">11-04</text>
+<path d="M519.77 630.00L519.77 892.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="519.77" y="924.00" text-anchor="middle" class="" style="">11-18</text>
+<path d="M662.10 630.00L662.10 892.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="662.10" y="924.00" text-anchor="middle" class="" style="">12-02</text>
+<path d="M804.43 630.00L804.43 892.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="804.43" y="924.00" text-anchor="middle" class="" style="">12-16</text>
+<path d="M961.00 630.00L961.00 892.00" stroke="#e3ebf1" stroke-width="1" stroke-dasharray="none"/>
+<text x="961.00" y="924.00" text-anchor="middle" class="" style="">12-31</text>
+<path d="M107.00 892.00L961.00 892.00" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="898.00" text-anchor="end" class="" style="">-60%</text>
+<path d="M107.00 854.57L961.00 854.57" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="860.57" text-anchor="end" class="" style="">-40%</text>
+<path d="M107.00 817.14L961.00 817.14" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="823.14" text-anchor="end" class="" style="">-20%</text>
+<path d="M107.00 779.71L961.00 779.71" stroke="#91a6b6" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="91.00" y="785.71" text-anchor="end" class="" style="">0%</text>
+<path d="M107.00 742.29L961.00 742.29" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="748.29" text-anchor="end" class="" style="">20%</text>
+<path d="M107.00 704.86L961.00 704.86" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="710.86" text-anchor="end" class="" style="">40%</text>
+<path d="M107.00 667.43L961.00 667.43" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="673.43" text-anchor="end" class="" style="">60%</text>
+<path d="M107.00 630.00L961.00 630.00" stroke="#dae3ec" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="636.00" text-anchor="end" class="" style="">80%</text>
+<polyline class="line" stroke="#3356b1" points="107.00,779.71 121.23,776.98 135.47,776.98 149.70,776.98 163.93,774.78 178.17,767.42 192.40,771.04 206.63,757.72 220.87,759.16 235.10,772.51 249.33,777.85 263.57,800.90 277.80,819.33 292.03,833.97 306.27,835.82 320.50,837.16 334.73,837.75 348.97,839.72 363.20,842.95 377.43,845.39 391.67,835.56 405.90,834.45 420.13,827.80 434.37,817.83 448.60,818.60 462.83,817.06 477.07,809.63 491.30,815.22 505.53,829.95 519.77,844.58 534.00,847.48 548.23,858.35 562.47,854.33 576.70,849.03 590.93,842.17 605.17,830.78 619.40,824.73 633.63,823.17 647.87,825.09 662.10,819.34 676.33,811.18 690.57,806.29 704.80,802.34 719.03,785.31 733.27,773.66 747.50,782.10 761.73,784.49 775.97,773.39 790.20,771.11 804.43,786.84 818.67,788.67 832.90,786.92 847.13,785.41 861.37,802.84 875.60,806.04 889.83,797.67 904.07,797.10 918.30,790.46 932.53,772.11 946.77,768.49 961.00,751.14"/>
+<circle cx="107.00" cy="779.71" r="6" fill="#3356b1" stroke="#fff" stroke-width="2"/>
+<circle cx="961.00" cy="751.14" r="6" fill="#3356b1" stroke="#fff" stroke-width="2"/>
+<text x="976.00" y="758.14" text-anchor="start" class="v" style="fill:#3356b1;font-size:20px">+15.27%</text>
+<polyline class="line" stroke="#b5491c" points="107.00,779.71 121.23,775.93 135.47,784.26 149.70,782.39 163.93,787.82 178.17,778.76 192.40,787.91 206.63,788.50 220.87,780.93 235.10,776.03 249.33,768.36 263.57,752.93 277.80,742.02 292.03,759.20 306.27,749.76 320.50,743.72 334.73,748.88 348.97,741.99 363.20,733.31 377.43,739.38 391.67,732.32 405.90,732.44 420.13,725.87 434.37,702.18 448.60,687.84 462.83,701.58 477.07,701.65 491.30,700.53 505.53,700.53 519.77,700.53 534.00,700.53 548.23,700.53 562.47,700.53 576.70,687.07 590.93,689.41 605.17,676.47 619.40,684.48 633.63,664.80 647.87,674.04 662.10,655.81 676.33,650.20 690.57,660.23 704.80,667.88 719.03,667.88 733.27,656.41 747.50,672.50 761.73,684.42 775.97,701.83 790.20,701.83 804.43,701.83 818.67,701.83 832.90,690.09 847.13,669.19 861.37,696.00 875.60,707.56 889.83,707.56 904.07,707.56 918.30,707.01 932.53,699.76 946.77,707.74 961.00,707.07"/>
+<rect x="101.50" y="774.21" width="11" height="11" fill="#b5491c" stroke="#fff" stroke-width="2"/>
+<rect x="955.50" y="701.57" width="11" height="11" fill="#b5491c" stroke="#fff" stroke-width="2"/>
+<text x="976.00" y="714.07" text-anchor="start" class="v" style="fill:#b5491c;font-size:20px">+38.82%</text>
+<text x="36.00" y="973.00" text-anchor="start" class="" style="">纵轴为相对起点的累计收益率，0% 对应起始净值。每个交易日一个点，按交易日等距排列。</text>
+</svg>
