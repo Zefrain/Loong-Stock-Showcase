@@ -1,0 +1,21 @@
+{
+  "bars": [
+    {"time": "09:31", "volume": 10, "amount": 100},
+    {"time": "09:32", "volume": 20, "amount": 210},
+    {"time": "09:33", "volume": 30, "amount": 300}
+  ],
+  "reference": {"v": 60, "amount": 610},
+  "equity": [
+    {"date": "2024-01-08", "nav": 1.0},
+    {"date": "2024-01-09", "nav": 1.02},
+    {"date": "2024-01-10", "nav": 0.9894},
+    {"date": "2024-01-11", "nav": 1.01},
+    {"date": "2024-01-12", "nav": 1.03}
+  ],
+  "executions": {
+    "A": {"status": "matured", "exit_date": "2024-01-09", "return_pct": 2},
+    "B": {"status": "matured", "exit_date": "2024-01-10", "return_pct": -3},
+    "C": {"status": "floating", "return_pct": 8},
+    "D": {"status": "matured", "exit_date": "2024-01-15", "return_pct": 5}
+  }
+}

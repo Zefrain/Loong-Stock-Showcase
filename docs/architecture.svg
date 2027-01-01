@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="542" viewBox="0 0 1040 542" role="img" aria-labelledby="title description" lang="zh-CN">
+  <title id="title">Loong-Stock · 项目能力与公开范围</title>
+  <desc id="description">完整系统包括数据接入、质量治理、研究训练、历史回放、版本选股和网站。公开示例从合成数据开始，演示量额核对、逐日指标和原子发布。模型、数据来源与交易逻辑不随示例分发。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" viewBox="0 0 6 6">
+      <path d="M0 0 6 3 0 6Z" fill="#657f94"/>
+    </marker>
+    <style>
+      text {font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;font-size:19px;fill:#253d50}
+      .label {font-weight:700;font-size:23px}
+      .small {font-size:17px;fill:#52687c}
+      .base {fill:#fff;stroke:#bfced9;stroke-width:1.6}
+      .sample {fill:#e6f7f1;stroke:#90c9b9;stroke-width:1.6}
+      .line {stroke:#657f94;stroke-width:2.5;fill:none;stroke-linejoin:round;marker-end:url(#arrow)}
+      .code {font-family:"DejaVu Sans Mono",monospace;font-size:16px;fill:#176253}
+    </style>
+  </defs>
+  <rect width="1040" height="542" rx="18" fill="#f5f8fb"/>
+  <text x="32" y="46" class="label">系统全景</text>
+  <text x="1008" y="45" class="small" text-anchor="end">业务架构 · 仅展示职责</text>
+  <g text-anchor="middle">
+    <rect class="base" x="32" y="132" width="208" height="107" rx="12"/>
+    <text class="label" x="136" y="176">数据接入</text>
+    <text x="136" y="210">行情与事件</text>
+    <path d="M240 185h41" class="line"/>
+    <rect class="base" x="284" y="132" width="196" height="107" rx="12"/>
+    <text class="label" x="382" y="176">数据治理</text>
+    <text x="382" y="210">时点、单位、覆盖</text>
+    <path d="M480 185h28v-70h26" class="line"/>
+    <path d="M480 185h28v70h26" class="line"/>
+    <rect class="base" x="537" y="69" width="471" height="94" rx="12"/>
+    <text class="label" x="772" y="107">研究与验证</text>
+    <text x="772" y="139">策略研究　→　训练与验证　→　历史回测</text>
+    <rect class="base" x="537" y="208" width="471" height="94" rx="12"/>
+    <text class="label" x="772" y="246">运行与交付</text>
+    <text x="772" y="278">版本选股　→　执行跟踪　→　报告与网站</text>
+  </g>
+  <path d="M32 331H1008" stroke="#bbccd8" stroke-width="1.5"/>
+  <text x="32" y="375" class="label" style="fill:#10614e">公开示例</text>
+  <text x="1008" y="374" class="small" text-anchor="end">合成数据 · 无网络请求 · 可在本地运行</text>
+  <g text-anchor="middle">
+    <rect class="sample" x="32" y="400" width="305" height="109" rx="12"/>
+    <text x="184" y="446" class="label">量额核对</text>
+    <text x="184" y="481" class="code">quantity.py</text>
+    <path class="line" d="M337 455h28"/>
+    <rect class="sample" x="368" y="400" width="304" height="109" rx="12"/>
+    <text x="520" y="446" class="label">逐日账户指标</text>
+    <text x="520" y="481" class="code">daily_metrics.py</text>
+    <path class="line" d="M672 455h28"/>
+    <rect class="sample" x="703" y="400" width="305" height="109" rx="12"/>
+    <text x="855" y="446" class="label">原子发布</text>
+    <text x="855" y="481" class="code">atomic_io.py</text>
+  </g>
+</svg>
